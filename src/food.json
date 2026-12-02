@@ -1274,7 +1274,7 @@
 			"img": "./images/crockpot/wetgoop.png",
 		"recipes": [
 			["any", "any", "any", "any"],
-			["twigs", "twigs", "twigs", "twigs"]
+			["twigs", "twigs", "twigs", "monstermeat"]
 		],
 		"restrictions": [
 			"none"
